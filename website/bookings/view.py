@@ -1,5 +1,7 @@
-from django.shortcuts import render
+from django.urls import path
+from .views import booking_page
 
 
-def booking_page(request):
-    return render(request, "bookings/booking.html")
+urlpatterns = [
+    path("bookings/", include("bookings.urls")),
+]
